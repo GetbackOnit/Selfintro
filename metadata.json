@@ -1,0 +1,6 @@
+
+{
+  "name": "AI Professional Portrait Pro",
+  "description": "Upload your casual photo and transform it into a professional studio-quality resume portrait using Gemini AI.",
+  "requestFramePermissions": ["camera"]
+}
